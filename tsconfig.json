@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "src/app/layout.jsx", "src/app/page.jsx", "src/app/payments/columns.jsx", "src/app/payments/data-table.jsx", "src/app/payments/page.jsx", "src/app/products/columns.jsx", "src/app/products/data-table.jsx", "src/app/products/page.jsx", "src/app/users/[id]/page.jsx", "src/app/users/columns.jsx", "src/app/users/data-table.jsx", "src/app/users/page.jsx", "src/components/providers/ThemeProvider.jsx", "src/components/ui/avatar.jsx", "src/components/ui/badge.jsx", "src/components/ui/breadcrumb.jsx", "src/components/ui/button.jsx", "src/components/ui/calendar.jsx", "src/components/ui/card.jsx", "src/components/ui/chart.jsx", "src/components/ui/checkbox.jsx", "src/components/ui/collapsible.jsx", "src/components/ui/dropdown-menu.jsx", "src/components/ui/form.jsx", "src/components/ui/hover-card.jsx", "src/components/ui/input.jsx", "src/components/ui/label.jsx", "src/components/ui/popover.jsx", "src/components/ui/progress.jsx", "src/components/ui/scroll-area.jsx", "src/components/ui/select.jsx", "src/components/ui/separator.jsx", "src/components/ui/sheet.jsx", "src/components/ui/sidebar.jsx", "src/components/ui/skeleton.jsx", "src/components/ui/table.jsx", "src/components/ui/textarea.jsx", "src/components/ui/tooltip.jsx", "src/components/AddCategory.jsx", "src/components/AddOrder.jsx", "src/components/AddProduct.jsx", "src/components/AddUser.jsx", "src/components/AppAreaChart.jsx", "src/components/AppBarChart.jsx", "src/components/AppLineChart.jsx", "src/components/AppPieChart.jsx", "src/components/AppSidebar.jsx", "src/components/CardList.jsx", "src/components/EditUser.jsx", "src/components/Navbar.jsx", "src/components/TablePagination.jsx", "src/components/TodoList.jsx", "src/hooks/use-mobile.js", "src/lib/utils.js"],
+  "exclude": ["node_modules"]
+}
